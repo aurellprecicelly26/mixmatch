@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 
-import '../../widgets/common/bottom_nav_bar.dart';
-import '../calendar/calendar_screen.dart';
-import '../create/create_outfit_screen.dart';
-import '../home/home_screen.dart';
-import '../profile/profile_screen.dart';
-import '../wardrobe/wardrobe_screen.dart';
+import '../widgets/common/bottom_nav_bar.dart';
+import 'calendar/calendar_screen.dart';
+import 'create/create_outfit_screen.dart';
+import 'home/home_screen.dart';
+import 'profile/profile_screen.dart';
+import 'wardrobe/wardrobe_screen.dart';
 
 /// Kerangka navigasi utama dengan 5 menu Bottom Navigation sesuai PRD.
 class MainShell extends StatefulWidget {
