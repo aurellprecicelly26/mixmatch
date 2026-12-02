@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Palet warna resmi MixMatch sesuai rencana pembangunan (Fase 4.1) & PRD.
 abstract final class AppColors {
